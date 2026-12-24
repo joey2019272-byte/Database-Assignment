@@ -68,28 +68,42 @@ ecommerce_orders_10000.csv
 
 Step 3: Run MongoDB Experiments
 
-Execute the MongoDB Python scripts in the `source code` folder to:
+
+Execute the Python benchmark script in the `Source_Code` folder to:
 
 1. Connect to MongoDB.
-2. Import the e-commerce dataset.
-3. Create the required indexes.
-4. Execute the benchmark workloads.
-5. Record the performance results.
+2. Retrieve the required sample data.
+3. Execute the benchmark workloads under different indexing strategies.
+4. Measure database performance.
+5. Record the experimental results in a CSV file.
+
+**Note:** The e-commerce dataset was imported and the required indexes were created manually using MongoDB Compass.
 
 Step 4: Run CockroachDB Experiments
 
-Execute the CockroachDB Python scripts in the `source code` folder to:
+
+CockroachDB was configured using SQL commands in CockroachDB SQL Shell. The Python benchmark script in the `Source_Code` folder is then executed to:
 
 1. Connect to CockroachDB.
-2. Create the required database tables.
-3. Import the same e-commerce dataset.
-4. Create the required indexes.
-5. Execute the benchmark workloads.
-6. Record the performance results.
+2. Retrieve and use the prepared e-commerce dataset.
+3. Execute the benchmark workloads under different indexing strategies.
+4. Measure database performance.
+5. Record the experimental results in a CSV file.
+
+**Note:** The database table and required indexes were created using SQL commands. Screenshots of the CockroachDB setup are provided in the `Figure` folder.
 
 Step 5: Compare Experimental Results
 
-Compare the performance of MongoDB and CockroachDB under different workloads and indexing strategies.
+
+Compare the experimental results of MongoDB and CockroachDB under different workloads and indexing strategies.
+
+Evaluate their performance based on:
+1. Throughput (operations per second).
+2. Average response time (milliseconds).
+3. Total execution time (seconds).
+
+Use the generated `benchmark_results.csv` file to analyse the performance differences between the two databases.
+
 
 ## 6. Experimental Results
 
