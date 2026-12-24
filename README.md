@@ -59,14 +59,14 @@ Step 2: Generate the E-commerce Dataset
 
 Run the dataset generation Python script:
 
+run this file "coode that generated the eccomerce dataset", it is located in the "source code" folder, we run the code in google.colab
 
-### Step 3: Generate the Dataset
+The script generates 10,000 synthetic e-commerce order records and saves them as:
 
-Locate the dataset generation Python file inside the `source code` folder.
+ecommerce_orders_10000.csv
 
-Run the script to generate the synthetic e-commerce dataset if it has not already been generated.
 
-### Step 4: Run MongoDB Experiments
+Step 3: Run MongoDB Experiments
 
 Execute the MongoDB Python scripts in the `source code` folder to:
 
@@ -76,7 +76,7 @@ Execute the MongoDB Python scripts in the `source code` folder to:
 4. Execute the benchmark workloads.
 5. Record the performance results.
 
-### Step 5: Run CockroachDB Experiments
+Step 4: Run CockroachDB Experiments
 
 Execute the CockroachDB Python scripts in the `source code` folder to:
 
@@ -87,40 +87,31 @@ Execute the CockroachDB Python scripts in the `source code` folder to:
 5. Execute the benchmark workloads.
 6. Record the performance results.
 
-### Step 6: Compare Experimental Results
+Step 5: Compare Experimental Results
 
 Compare the performance of MongoDB and CockroachDB under different workloads and indexing strategies.
 
-## 7. Experimental Results
+## 6. Experimental Results
 
-The `result` folder contains the experimental outputs collected from the database benchmarks.
+The `source code` folder which file `run_benchmark.py`  contains the experimental outputs collected from the database benchmarks.
+These results are used to compare the performance of MongoDB and CockroachDB under different indexing strategies and workloads.
 
-The `figure` folder contains the graphs and visualisations used to compare database performance.
+The `source code` folder which file `create_charts.py` contains the graphs and visualisations used to compare database performance.
 
-The evaluation considers performance measurements such as:
 
-- Throughput
-- Response time
-- CPU usage
-- Memory usage
-- Storage usage
-
-Only metrics actually collected in the experiments are included in the final results.
-
-## 8. Screenshots and Visualisations
+## 7. Screenshots and Visualisations
 
 Screenshots of actual Python execution, database operations, benchmark outputs and experimental results are provided in the repository.
 
 These screenshots demonstrate the execution process and support the findings presented in the final assignment report.
 
-## 9. Reproducibility
+## 8. Reproducibility
 
-Both MongoDB and CockroachDB use the same synthetic e-commerce dataset and comparable experimental workloads.
+## Reproducibility
 
-The Python source code and execution instructions are provided to allow the experiments to be reproduced.
+Both MongoDB and CockroachDB use the same synthetic e-commerce dataset and comparable experimental workloads to ensure a fair performance comparison.
 
-Database credentials and sensitive connection information should be configured locally and must not be uploaded to the public repository.
+The Python source code, required libraries and execution instructions are provided to allow users to repeat the experiments and generate results for further comparison.
 
-## 10. References
 
-Research papers and supporting materials are available in the `Ref` folder.
+
